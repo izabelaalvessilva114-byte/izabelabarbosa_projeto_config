@@ -1,1 +1,1 @@
-# izabelabarbosa_projeto_config
+# Agora estou aprendendo a controlar versões com Git e GitHub.
